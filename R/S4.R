@@ -34,7 +34,7 @@ setMethod("show", "HmdbEntry", function(object) {
     return(character())
   return(unname(unlist(locs)))
 }
-HmdbEntryOLD = function(prefix = "http://www.hmdb.ca/metabolites/", id = "HMDB0000001", 
+HmdbEntryOLD = function(prefix = "https://hmdb.ca/metabolites/", id = "HMDB0000001", 
     keepFull = TRUE) {
     imp = hmxToList(prefix = prefix, id = id)
     tissues = unname(unlist(imp$tissue_locations))
@@ -112,7 +112,7 @@ setMethod("store", "HmdbEntry", function(x) .store(x))
 #' @examples
 #' HmdbEntry()
 #' @export
-HmdbEntry = function (prefix = "http://www.hmdb.ca/metabolites/", id = "HMDB0000001", 
+HmdbEntry = function (prefix = "https://hmdb.ca/metabolites/", id = "HMDB0000001", 
     keepFull = TRUE) 
 {
     imp = hmxToList(prefix = prefix, id = id)

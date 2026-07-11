@@ -2,7 +2,15 @@ library(hmdbQuery)
 
 context("communication and accessors")
 
+api_works <- tryCatch({
+    lk <- HmdbEntry()
+    inherits(lk, "HmdbEntry")
+}, error = function(e) {
+    FALSE
+})
+
 test_that("query resolves", {
+ if (!api_works) skip("HMDB API is offline/unreachable")
  lk1 = HmdbEntry()
  expect_true(class(lk1)=="HmdbEntry")
  expect_true(length(diseases(lk1))>2)
