@@ -11,7 +11,7 @@ S4Vectors DataFrame
 www.hmdb.ca xml
 }
 \usage{
-hmdb_disease
+data(hmdb_disease)
 }
 \description{
 hmdb_disease: Sept 2017 extract from hmdb.ca of direct disease associations

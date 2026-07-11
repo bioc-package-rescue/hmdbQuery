@@ -11,7 +11,7 @@ S4Vectors DataFrame
 www.hmdb.ca xml
 }
 \usage{
-hmdb_omim
+data(hmdb_omim)
 }
 \description{
 hmdb_omim: Sept 2017 extract from hmdb.ca of direct omim associations

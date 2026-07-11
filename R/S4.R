@@ -110,7 +110,9 @@ setMethod("store", "HmdbEntry", function(x) .store(x))
 #' result is returned with a warning.  Such entries should be
 #' reported to the hmdbQuery maintainer for map revision.
 #' @examples
+#' \dontrun{
 #' HmdbEntry()
+#' }
 #' @export
 HmdbEntry = function (prefix = "https://hmdb.ca/metabolites/", id = "HMDB0000001", 
     keepFull = TRUE) 

@@ -11,7 +11,7 @@ S4Vectors DataFrame
 www.hmdb.ca xml
 }
 \usage{
-hmdb_gene
+data(hmdb_gene)
 }
 \description{
 hmdb_gene: Sept 2017 extract from hmdb.ca of direct gene associations

@@ -11,7 +11,7 @@ HmdbEntry instance
 www.hmdb.ca
 }
 \usage{
-hmdb1
+data(hmdb1)
 }
 \description{
 hmdb1: demonstration HMDB entry

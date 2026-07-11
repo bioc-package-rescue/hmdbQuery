@@ -5,7 +5,7 @@
 \title{Constructor for HmdbEntry instance}
 \usage{
 HmdbEntry(
-  prefix = "http://www.hmdb.ca/metabolites/",
+  prefix = "https://hmdb.ca/metabolites/",
   id = "HMDB0000001",
   keepFull = TRUE
 )
@@ -31,5 +31,7 @@ result is returned with a warning.  Such entries should be
 reported to the hmdbQuery maintainer for map revision.
 }
 \examples{
+\dontrun{
 HmdbEntry()
+}
 }

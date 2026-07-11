@@ -11,7 +11,7 @@ S4Vectors DataFrame
 www.hmdb.ca xml
 }
 \usage{
-hmdb_protein
+data(hmdb_protein)
 }
 \description{
 hmdb_protein: Sept 2017 extract from hmdb.ca of direct protein associations
